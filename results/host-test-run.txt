@@ -1,0 +1,54 @@
+=== rtlat host run (gcc build, Linux host, dev validation) ===
+Fri Dec  4 11:34:38 UTC 2026
+rtlat: warning: could not set SCHED_FIFO priority 50 (Operation not permitted); measuring at the default scheduling policy
+rtlat: CLOCK_MONOTONIC resolution: 1 ns
+rtlat: 2000 iterations, period 1000 us, SCHED_FIFO not applied
+  min    :     20.256 us
+  mean   :    204.250 us
+  max    :  50456.761 us
+  stddev :   1873.369 us
+  jitter :  50436.505 us  (max - min)
+  p50    :     75.549 us
+  p99    :   1227.830 us
+  p99.9  :  49413.677 us
+
+Latency histogram (wake-up lateness):
+     <=      1 us :        0 
+     1-     2 us :        0 
+     2-     5 us :        0 
+     5-    10 us :        0 
+    10-    20 us :        0 
+    20-    50 us :        3 
+    50-   100 us :     1767 ****************************************
+   100-   200 us :      104 **
+   200-   500 us :       75 *
+   500-  1000 us :       30 
+      >   1000 us :       21 
+
+=== quiet mode ===
+rtlat: warning: could not set SCHED_FIFO priority 50 (Operation not permitted); measuring at the default scheduling policy
+iterations=500 min_us=61.783 mean_us=134.107 max_us=6507.702 stddev_us=370.658 jitter_us=6445.919 p99_us=1564.393
+
+=== analyze.py on host-run.csv ===
+samples : 2000
+min     :     20.256 us
+mean    :    204.250 us
+max     :  50456.761 us
+stddev  :   1873.369 us
+jitter  :  50436.505 us  (max - min)
+p50     :     75.549 us
+p99     :   1227.830 us
+p99.9   :  49413.677 us
+
+Latency histogram:
+    <= 1      us :        0 
+     1-2      us :        0 
+     2-5      us :        0 
+     5-10     us :        0 
+    10-20     us :        0 
+    20-50     us :        3 
+    50-100    us :     1767 ****************************************
+   100-200    us :      104 **
+   200-500    us :       75 *
+   500-1000   us :       30 
+     > 1000   us :       21 
