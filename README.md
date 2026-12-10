@@ -9,7 +9,7 @@
 (captions burned in, no audio; the MP4 is embedded in
 [`demo/rtlat-demo.html`](demo/rtlat-demo.html) in this repository, so the
 video stays available independent of any external video host.
-Backup mirror: <https://cdn.statically.io/gh/sunyeung222/rtlat/main/demo/rtlat-demo.html>)
+Pinned-commit copy: <https://raw.githack.com/sunyeung222/rtlat/4e2685fef1156b3077fb278bb62cfe3ea6d97294/demo/rtlat-demo.html>)
 
 `rtlat` is a small, dependency-free command-line tool that runs **on the
 QNX 8.0 target** and measures the one number real-time developers actually
