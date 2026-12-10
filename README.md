@@ -3,6 +3,14 @@
 **QNX Global Hackathon — Category: Developer Tooling & Host Tools**
 *(tools that make building for QNX easier, on the host or on the target)*
 
+## Demo video
+
+▶ **[Watch the 2:31 demo video](https://raw.githack.com/sunyeung222/rtlat/main/demo/rtlat-demo.html)**
+(captions burned in, no audio; the MP4 is embedded in
+[`demo/rtlat-demo.html`](demo/rtlat-demo.html) in this repository, so the
+video stays available independent of any external video host.
+Backup mirror: <https://cdn.statically.io/gh/sunyeung222/rtlat/main/demo/rtlat-demo.html>)
+
 `rtlat` is a small, dependency-free command-line tool that runs **on the
 QNX 8.0 target** and measures the one number real-time developers actually
 live or die by: **how late a periodic real-time thread wakes up**.
